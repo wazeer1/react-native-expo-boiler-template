@@ -1,0 +1,49 @@
+src/app/(auth)/login.tsx(13,28): error TS2307: Cannot find module '../components/ui/Typography' or its corresponding type declarations.
+src/app/(auth)/login.tsx(14,33): error TS2307: Cannot find module '../components/ui/ControlledInput' or its corresponding type declarations.
+src/app/(auth)/login.tsx(15,24): error TS2307: Cannot find module '../components/ui/Button' or its corresponding type declarations.
+src/app/(auth)/login.tsx(16,25): error TS2307: Cannot find module '../constants/Colors' or its corresponding type declarations.
+src/app/(auth)/login.tsx(17,42): error TS2307: Cannot find module '../constants/Spacing' or its corresponding type declarations.
+src/app/(auth)/login.tsx(18,32): error TS2307: Cannot find module '../store/hooks' or its corresponding type declarations.
+src/app/(auth)/login.tsx(19,39): error TS2307: Cannot find module '../features/auth/authSlice' or its corresponding type declarations.
+src/app/(auth)/signup.tsx(13,28): error TS2307: Cannot find module '../components/ui/Typography' or its corresponding type declarations.
+src/app/(auth)/signup.tsx(14,33): error TS2307: Cannot find module '../components/ui/ControlledInput' or its corresponding type declarations.
+src/app/(auth)/signup.tsx(15,24): error TS2307: Cannot find module '../components/ui/Button' or its corresponding type declarations.
+src/app/(auth)/signup.tsx(16,25): error TS2307: Cannot find module '../constants/Colors' or its corresponding type declarations.
+src/app/(auth)/signup.tsx(17,42): error TS2307: Cannot find module '../constants/Spacing' or its corresponding type declarations.
+src/app/(tabs)/_layout.tsx(24,51): error TS2322: Type '{ color: string; size: number; }' is not assignable to type 'IntrinsicAttributes & LucideProps'.
+  Property 'color' does not exist on type 'IntrinsicAttributes & LucideProps'.
+src/app/(tabs)/_layout.tsx(31,55): error TS2322: Type '{ color: string; size: number; }' is not assignable to type 'IntrinsicAttributes & LucideProps'.
+  Property 'color' does not exist on type 'IntrinsicAttributes & LucideProps'.
+src/app/(tabs)/_layout.tsx(38,54): error TS2322: Type '{ color: string; size: number; }' is not assignable to type 'IntrinsicAttributes & LucideProps'.
+  Property 'color' does not exist on type 'IntrinsicAttributes & LucideProps'.
+src/app/(tabs)/_layout.tsx(45,50): error TS2322: Type '{ color: string; size: number; }' is not assignable to type 'IntrinsicAttributes & LucideProps'.
+  Property 'color' does not exist on type 'IntrinsicAttributes & LucideProps'.
+src/app/(tabs)/guide.tsx(10,72): error TS2339: Property 'content' does not exist on type '{ container: {}; codeBlock: { backgroundColor: string; padding: any; borderRadius: any; borderLeftWidth: number; borderLeftColor: any; }; }'.
+src/app/(tabs)/guide.tsx(13,27): error TS2339: Property 'section' does not exist on type '{ container: {}; codeBlock: { backgroundColor: string; padding: any; borderRadius: any; borderLeftWidth: number; borderLeftColor: any; }; }'.
+src/app/(tabs)/guide.tsx(14,48): error TS2339: Property 'sectionTitle' does not exist on type '{ container: {}; codeBlock: { backgroundColor: string; padding: any; borderRadius: any; borderLeftWidth: number; borderLeftColor: any; }; }'.
+src/app/(tabs)/guide.tsx(29,27): error TS2339: Property 'section' does not exist on type '{ container: {}; codeBlock: { backgroundColor: string; padding: any; borderRadius: any; borderLeftWidth: number; borderLeftColor: any; }; }'.
+src/app/(tabs)/guide.tsx(30,48): error TS2339: Property 'sectionTitle' does not exist on type '{ container: {}; codeBlock: { backgroundColor: string; padding: any; borderRadius: any; borderLeftWidth: number; borderLeftColor: any; }; }'.
+src/app/(tabs)/guide.tsx(39,27): error TS2339: Property 'section' does not exist on type '{ container: {}; codeBlock: { backgroundColor: string; padding: any; borderRadius: any; borderLeftWidth: number; borderLeftColor: any; }; }'.
+src/app/(tabs)/guide.tsx(40,48): error TS2339: Property 'sectionTitle' does not exist on type '{ container: {}; codeBlock: { backgroundColor: string; padding: any; borderRadius: any; borderLeftWidth: number; borderLeftColor: any; }; }'.
+src/app/(tabs)/guide.tsx(46,27): error TS2339: Property 'footer' does not exist on type '{ container: {}; codeBlock: { backgroundColor: string; padding: any; borderRadius: any; borderLeftWidth: number; borderLeftColor: any; }; }'.
+src/app/(tabs)/guide.tsx(60,22): error TS2304: Cannot find name 'Colors'.
+src/app/(tabs)/guide.tsx(61,14): error TS2304: Cannot find name 'Layout'.
+src/app/(tabs)/guide.tsx(62,19): error TS2304: Cannot find name 'Layout'.
+src/app/(tabs)/guide.tsx(64,22): error TS2304: Cannot find name 'Colors'.
+src/app/(tabs)/index.tsx(44,19): error TS2322: Type '{ color: "#8E8E93"; size: number; }' is not assignable to type 'IntrinsicAttributes & LucideProps'.
+  Property 'color' does not exist on type 'IntrinsicAttributes & LucideProps'.
+src/app/(tabs)/ui-kit.tsx(33,36): error TS2322: Type '"textMuted"' is not assignable to type '"primary" | "secondary" | "success" | "warning" | "error" | "default" | "muted"'.
+src/app/(tabs)/ui-kit.tsx(37,19): error TS2322: Type '{ color: "#8E8E93"; size: number; }' is not assignable to type 'IntrinsicAttributes & LucideProps'.
+  Property 'color' does not exist on type 'IntrinsicAttributes & LucideProps'.
+src/app/(tabs)/ui-kit.tsx(41,20): error TS2304: Cannot find name 'searchQuery'.
+src/app/(tabs)/ui-kit.tsx(42,27): error TS2304: Cannot find name 'setSearchQuery'.
+src/app/(tabs)/ui-kit.tsx(49,10): error TS2304: Cannot find name 'filteredSections'.
+src/app/(tabs)/ui-kit.tsx(64,31): error TS2322: Type '{ color: "#D1D1D6"; size: number; }' is not assignable to type 'IntrinsicAttributes & LucideProps'.
+  Property 'color' does not exist on type 'IntrinsicAttributes & LucideProps'.
+src/app/(tabs)/ui-kit.tsx(105,24): error TS2339: Property 'primary' does not exist on type '{ light: { text: string; textMuted: string; textOnPrimary: string; background: string; surface: string; modal: string; tint: string; primary: "#007AFF"; secondary: "#5856D6"; border: string; inputBackground: string; ... 4 more ...; warning: "#FFCC00"; }; dark: { ...; }; }'.
+src/components/forms/TextInput.tsx(93,72): error TS2345: Argument of type '(e: BlurEvent) => void' is not assignable to parameter of type '() => void'.
+  Target signature provides too few arguments. Expected 1 or more, but got 0.
+src/components/shared/TabBar.tsx(69,29): error TS2339: Property 'tabBarTestID' does not exist on type 'BottomTabNavigationOptions'.
+src/components/ui/ControlledInput.tsx(58,20): error TS2339: Property 'background' does not exist on type '{ readonly primary: "#007AFF"; readonly primaryLight: "#E5F1FF"; readonly secondary: "#5856D6"; readonly accent: "#FF9500"; readonly success: "#34C759"; readonly warning: "#FFCC00"; ... 9 more ...; readonly gray800: "#1C1C1E"; }'.
+src/store/hooks.ts(2,26): error TS2614: Module '"./rootReducer"' has no exported member 'AppDispatch'. Did you mean to use 'import AppDispatch from "./rootReducer"' instead?
+src/utils/storage.ts(3,28): error TS2693: 'MMKV' only refers to a type, but is being used as a value here.
