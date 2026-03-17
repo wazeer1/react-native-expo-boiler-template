@@ -17,6 +17,7 @@ import { Spacing as LayoutSpacing } from '../../constants/Spacing';
 import { useThemeColor } from '../../hooks/useThemeColor';
 import { useAppDispatch } from '../../store/hooks';
 import { setAuthToken, setUser } from '../../features/auth/authSlice';
+import { useGoogleAuth } from '../../hooks/useGoogleAuth';
 
 const loginSchema = z.object({
   emailOrPhone: z.string().min(1, 'Email or Phone is required'),
@@ -29,6 +30,8 @@ export default function LoginScreen() {
   const router = useRouter();
   const dispatch = useAppDispatch();
   const [isLoading, setIsLoading] = useState(false);
+  
+  const { signIn, isLoading: isGoogleLoading, error: googleError } = useGoogleAuth();
 
   const { control, handleSubmit, formState: { errors } } = useForm<LoginFormData>({
     resolver: zodResolver(loginSchema),
@@ -104,8 +107,16 @@ export default function LoginScreen() {
           <Button
             title="Continue with Google"
             variant="outline"
+            onPress={signIn}
+            loading={isGoogleLoading}
             className="mb-8"
           />
+
+          {googleError && (
+            <Typography variant="body" className="text-error text-center mb-4">
+              {googleError}
+            </Typography>
+          )}
 
           <View style={styles.footer}>
             <Typography variant="body" color="muted">Don't have an account? </Typography>
